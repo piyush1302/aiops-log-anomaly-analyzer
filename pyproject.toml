@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aiops-log-anomaly-analyzer"
+version = "1.0.0"
+description = "FinOps DCR log filter and AIOps anomaly detector for Azure Monitor, Dynatrace, and Datadog."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]

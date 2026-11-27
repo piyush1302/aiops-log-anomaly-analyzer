@@ -1,0 +1,5 @@
+{
+  "drop_paths": ["/healthz", "/readyz", "/metrics"],
+  "min_severity": "WARNING",
+  "preserve_status_codes_gte": 500
+}
